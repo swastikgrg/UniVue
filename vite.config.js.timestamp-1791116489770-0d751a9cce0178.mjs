@@ -1,0 +1,18 @@
+// vite.config.js
+import { defineConfig } from "file:///C:/Users/ishit/Downloads/Univeristy/node_modules/vite/dist/node/index.js";
+import react from "file:///C:/Users/ishit/Downloads/Univeristy/node_modules/@vitejs/plugin-react/dist/index.js";
+import { viteSingleFile } from "file:///C:/Users/ishit/Downloads/Univeristy/node_modules/vite-plugin-singlefile/dist/esm/index.js";
+import fs from "fs";
+var vite_config_default = defineConfig({
+  root: fs.realpathSync(process.cwd()),
+  plugins: [react(), viteSingleFile()],
+  base: "./",
+  server: {
+    port: 5173,
+    host: true
+  }
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcuanMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCJDOlxcXFxVc2Vyc1xcXFxpc2hpdFxcXFxEb3dubG9hZHNcXFxcVW5pdmVyaXN0eVwiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9maWxlbmFtZSA9IFwiQzpcXFxcVXNlcnNcXFxcaXNoaXRcXFxcRG93bmxvYWRzXFxcXFVuaXZlcmlzdHlcXFxcdml0ZS5jb25maWcuanNcIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfaW1wb3J0X21ldGFfdXJsID0gXCJmaWxlOi8vL0M6L1VzZXJzL2lzaGl0L0Rvd25sb2Fkcy9Vbml2ZXJpc3R5L3ZpdGUuY29uZmlnLmpzXCI7aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZSc7XG5pbXBvcnQgcmVhY3QgZnJvbSAnQHZpdGVqcy9wbHVnaW4tcmVhY3QnO1xuaW1wb3J0IHsgdml0ZVNpbmdsZUZpbGUgfSBmcm9tICd2aXRlLXBsdWdpbi1zaW5nbGVmaWxlJztcbmltcG9ydCBmcyBmcm9tICdmcyc7XG5cbmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7XG4gIHJvb3Q6IGZzLnJlYWxwYXRoU3luYyhwcm9jZXNzLmN3ZCgpKSxcbiAgcGx1Z2luczogW3JlYWN0KCksIHZpdGVTaW5nbGVGaWxlKCldLFxuICBiYXNlOiAnLi8nLFxuICBzZXJ2ZXI6IHtcbiAgICBwb3J0OiA1MTczLFxuICAgIGhvc3Q6IHRydWVcbiAgfVxufSk7XG5cbiJdLAogICJtYXBwaW5ncyI6ICI7QUFBcVMsU0FBUyxvQkFBb0I7QUFDbFUsT0FBTyxXQUFXO0FBQ2xCLFNBQVMsc0JBQXNCO0FBQy9CLE9BQU8sUUFBUTtBQUVmLElBQU8sc0JBQVEsYUFBYTtBQUFBLEVBQzFCLE1BQU0sR0FBRyxhQUFhLFFBQVEsSUFBSSxDQUFDO0FBQUEsRUFDbkMsU0FBUyxDQUFDLE1BQU0sR0FBRyxlQUFlLENBQUM7QUFBQSxFQUNuQyxNQUFNO0FBQUEsRUFDTixRQUFRO0FBQUEsSUFDTixNQUFNO0FBQUEsSUFDTixNQUFNO0FBQUEsRUFDUjtBQUNGLENBQUM7IiwKICAibmFtZXMiOiBbXQp9Cg==

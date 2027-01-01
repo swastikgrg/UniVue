@@ -1,0 +1,49 @@
+# UniScope Apache Configuration for InfinityFree / Shared Hosting
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /Univeristy/
+
+# 1. If requested file or directory physically exists, serve directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# 2. Case-insensitive fallback rewrites between lowercase and Capitalized folders
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^programmes(/.*)?$ Programmes$1 [L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Programmes(/.*)?$ programmes$1 [L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^compare(/.*)?$ Compare$1 [L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Compare(/.*)?$ compare$1 [L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^contact(/.*)?$ Contact$1 [L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Contact(/.*)?$ contact$1 [L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^universities(/.*)?$ Universities$1 [L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^Universities(/.*)?$ universities$1 [L,NC]
+</IfModule>
+
+# Enable default index
+DirectoryIndex index.html
+
+# UTF-8 Charset
+AddDefaultCharset UTF-8
